@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #282c34;
+    font-family: 'Arial', sans-serif;
+    color: #e0e0e0;
+    overflow: hidden;
+}
+
+#game-container {
+    border: 2px solid #61dafb;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 320px; /* Canvas width + padding */
+    height: 520px; /* Canvas height + padding */
+    box-shadow: 0 0 20px rgba(97, 218, 251, 0.5);
+    position: relative;
+}
+
+.game-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #20232a;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    transition: opacity 0.5s ease-in-out;
+    opacity: 0;
+    pointer-events: none; /* Disable interaction when hidden */
+}
+
+.game-screen.active {
+    opacity: 1;
+    pointer-events: auto; /* Enable interaction when active */
+}
+
+h1 {
+    color: #61dafb;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+h2 {
+    color: #61dafb;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+button {
+    background-color: #61dafb;
+    color: #20232a;
+    border: none;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #21a1f1;
+    transform: translateY(-2px);
+}
+
+.difficulty-selector {
+    margin-top: 20px;
+    font-size: 1.1em;
+}
+
+.difficulty-selector label {
+    margin-right: 10px;
+}
+
+.difficulty-selector select {
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: 1px solid #61dafb;
+    background-color: #3a3f47;
+    color: #e0e0e0;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+#game-play-screen {
+    justify-content: flex-start;
+    padding: 0;
+}
+
+#score-display {
+    width: 100%;
+    background-color: #3a3f47;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 1.2em;
+    color: #e0e0e0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    z-index: 10;
+}
+
+#game-canvas {
+    background-color: #3a3f47;
+    display: block;
+    margin: 0 auto;
+    border-top: 1px solid #61dafb;
+    border-bottom: 1px solid #61dafb;
+}
+
+#pause-resume-btn {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+}
+
+#final-score {
+    color: #61dafb;
+    font-weight: bold;
+}
+
+/* Game elements styling (will be drawn on canvas, but for conceptual understanding) */
+/* Player car (example, will be drawn with JS) */
+/* .player-car {
+    background-color: #e74c3c;
+    width: 30px;
+    height: 50px;
+    position: absolute;
+} */
+
+/* Obstacle (example, will be drawn with JS) */
+/* .obstacle {
+    background-color: #f1c40f;
+    width: 40px;
+    height: 40px;
+    position: absolute;
+} */

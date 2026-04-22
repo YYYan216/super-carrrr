@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>賽車小遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- 開始介面 -->
+        <div id="start-screen" class="game-screen active">
+            <h1>賽車小遊戲</h1>
+            <button id="start-game-btn">開始遊戲</button>
+            <button id="rules-btn">遊戲規則</button>
+            <div class="difficulty-selector">
+                <label for="difficulty">選擇難度:</label>
+                <select id="difficulty">
+                    <option value="easy">簡單</option>
+                    <option value="medium">中等</option>
+                    <option value="hard">困難</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- 遊戲規則介面 -->
+        <div id="rules-screen" class="game-screen">
+            <h2>遊戲規則</h2>
+            <p>使用鍵盤左右箭頭鍵控制賽車移動。</p>
+            <p>躲避障礙物，盡可能獲得高分！</p>
+            <button id="back-to-start-btn">返回</button>
+        </div>
+
+        <!-- 遊戲畫面 -->
+        <div id="game-play-screen" class="game-screen">
+            <div id="score-display">分數: 0</div>
+            <canvas id="game-canvas" width="300" height="500"></canvas>
+            <button id="pause-resume-btn">暫停</button>
+        </div>
+
+        <!-- 遊戲結束介面 -->
+        <div id="game-over-screen" class="game-screen">
+            <h2>遊戲結束！</h2>
+            <p>你的分數: <span id="final-score">0</span></p>
+            <button id="restart-game-btn">重新開始</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
